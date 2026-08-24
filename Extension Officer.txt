@@ -1,0 +1,6 @@
+1. User home page with all features availability
+2. Login functionality with credential validation and error messaging for invalid attempts
+3. Dashboard interface containing a side menu, header, and footer
+4. District report dashboard to view crop, disease, location, and date data specifically for the officer's assigned district
+5. Report filtering system to sort data by crop type, disease name, and date range
+6. Outbreak hotspot identification to rank and display upazilas based on the number of submitted reports

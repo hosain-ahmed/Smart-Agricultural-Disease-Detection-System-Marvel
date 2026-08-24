@@ -1,0 +1,5 @@
+1. User home page with all features availability
+2. Secure login that grants strictly read-only access and blocks any create, edit, or delete actions
+3. Dashboard interface containing a side menu, header, and footer
+4. Outbreak trend charts to visualize how a selected disease has spread over a specific time period
+5. Data export functionality to generate and download files matching the filtered on-screen data

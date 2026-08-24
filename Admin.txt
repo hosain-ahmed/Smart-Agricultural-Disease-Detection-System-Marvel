@@ -1,0 +1,8 @@
+1. User home page with all features availability
+2. Secure Admin login that blocks unauthorized or invalid access attempts
+3. Dashboard interface containing a side menu, header, and footer
+4. Account management to create, edit, deactivate, and force password resets for Extension Officer and Researcher accounts
+5. Disease database management to add, edit, and delete disease names, symptoms, and treatments
+6. Crop database management to add, edit, and delete crop types and their associated icons
+7. Diagnosis logic configuration to create symptom questions, define answer options, and link them to specific diseases
+8. System analytics dashboard to view statistics on diagnoses per crop and disease over a selected time period

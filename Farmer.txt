@@ -1,0 +1,11 @@
+1. User home page with all features availability
+2. Account registration capturing name, phone number, email, and password, including field validation and duplicate checks
+3. Login functionality with credential validation, error messaging, and an OTP-based password reset option
+4. Dashboard interface containing a side menu, a header with user details, and a footer with policy links
+5. Crop selection tool to filter diagnosis questions based on the chosen crop
+6. Symptom-based diagnosis using icon-based questions to run on-device logic and display disease names with treatment recommendations
+7. Feedback collection to allow farmers to report if the treatment worked or did not work
+8. Offline mode to run questionnaires and store diagnosis results locally when there is no internet connection
+9. Data synchronization to automatically upload offline records to the server once the internet connection is restored
+10. Diagnosis history log displaying previous records in chronological order
+11. Language localization feature with a toggle to display the entire interface in Bangla
